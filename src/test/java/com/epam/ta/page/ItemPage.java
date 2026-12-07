@@ -60,7 +60,6 @@ public class ItemPage extends Abstractpage {
         return driver.getCurrentUrl();
     }
 
-    // Header validations
 
     public boolean isLogoDisplayed() {
         return LogoSwag.isDisplayed();
@@ -83,7 +82,7 @@ public class ItemPage extends Abstractpage {
         return MenuBotton.isDisplayed();
     }
 
-    // Product validations
+    // validaciones del producto
 
     public boolean isProductImageDisplayed() {
         return productImage.isDisplayed();
@@ -109,7 +108,7 @@ public class ItemPage extends Abstractpage {
         return backToProductsButton.isDisplayed();
     }
 
-    // Social network validations
+    // validaciones redes sociales
 
     public boolean isTwitterLinkDisplayed() {
         return Xlink.isDisplayed();
