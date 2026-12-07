@@ -1,0 +1,12 @@
+com\epam\ta\service\UserCreator.class
+com\epam\ta\test\UC1.class
+com\epam\ta\page\ItemPage.class
+com\epam\ta\page\LoginPage.class
+com\epam\ta\test\CommonConditions.class
+com\epam\ta\model\User.class
+com\epam\ta\page\InventoryPage.class
+com\epam\ta\driver\DriverManager.class
+com\epam\ta\page\Abstractpage.class
+com\epam\ta\test\UC3.class
+com\epam\ta\service\TestDataReader.class
+com\epam\ta\test\UC2.class
